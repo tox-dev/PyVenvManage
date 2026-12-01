@@ -84,7 +84,7 @@ jobs:
           artifact-ids: ${{ needs.sign.outputs.artifact-id }}
           path: dist
       - name: 🐍 Install uv
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           version: latest-known
           python-version: "3.15"
@@ -217,7 +217,7 @@ jobs:
     steps:
       - name: 🔑 Create release App token
         id: token
-        uses: actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@v3.4.0
         with:
           client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
