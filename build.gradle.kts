@@ -12,7 +12,7 @@ buildscript {
     dependencies {
         constraints {
             classpath("org.freemarker:freemarker:2.3.35")
-            classpath("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+            classpath("com.fasterxml.jackson.core:jackson-databind:2.23.1")
             classpath("io.opentelemetry:opentelemetry-api:1.69.1")
             classpath("org.jsoup:jsoup:1.24.1")
         }
